@@ -1,0 +1,9 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Clarify Project Requirements — Next.js school website in Portuguese, inspired by AS Madrid.
+- [x] Scaffold the Project — Next.js App Router with TypeScript.
+- [x] Customize the Project — Responsive Portuguese school website.
+- [x] Install Required Extensions — None required.
+- [x] Compile the Project — Build, lint and dependency audit passed.
+- [x] Create and Run Task — Not needed; npm scripts provide development and build commands.
+- [x] Launch the Project — Development server launched for browser validation.
+- [x] Ensure Documentation is Complete — README includes setup and placeholder guidance.
