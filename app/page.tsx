@@ -1,43 +1,8 @@
-"use client";
-
-import { useState } from "react";
-import { ArrowDown, ArrowRight, ArrowUpRight, BookOpen, GraduationCap, Heart, Menu, X } from "lucide-react";
-
-const navigation = [
-  { label: "A nossa escola", href: "#a-nossa-escola" },
-  { label: "Aprendizagem", href: "#aprendizagem" },
-  { label: "Vida escolar", href: "#vida-escolar" },
-  { label: "Admissões", href: "#admissoes" },
-];
-
-function SchoolLogo({ light = false }: { light?: boolean }) {
-  return (
-    <a className={`school-logo ${light ? "school-logo-light" : ""}`} href="#inicio" aria-label="Gustave Eiffel — início">
-      <span className="logo-mark" aria-hidden="true"><span>GE</span><i /></span>
-      <span className="logo-copy"><strong>GUSTAVE<br />EIFFEL</strong><small>COMPLEXO ESCOLAR PRIVADO</small></span>
-    </a>
-  );
-}
+import { ArrowDown, ArrowRight, ArrowUpRight, BookOpen, GraduationCap, Heart } from "lucide-react";
 
 export default function Home() {
-  const [menuOpen, setMenuOpen] = useState(false);
-
   return (
     <main id="inicio">
-      <div className="utility-bar">
-        <div className="utility-inner"><span>UM LUGAR PARA CRESCER, UM MUNDO PARA DESCOBRIR.</span><div><a href="#vida-escolar">Comunidade</a><a href="#contactos">Contactos</a><span className="language">PT</span></div></div>
-      </div>
-      <header className="header">
-        <div className="header-inner">
-          <SchoolLogo />
-          <nav className="desktop-nav" aria-label="Navegação principal">
-            {navigation.map((item) => <a href={item.href} key={item.label}>{item.label}</a>)}
-          </nav>
-          <a className="header-cta" href="#admissoes">FAÇA PARTE <ArrowUpRight size={16} /></a>
-          <button className="menu-toggle" type="button" aria-label={menuOpen ? "Fechar menu" : "Abrir menu"} aria-expanded={menuOpen} aria-controls="mobile-menu" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
-        </div>
-        {menuOpen && <nav className="mobile-nav" id="mobile-menu" aria-label="Navegação móvel">{navigation.map((item) => <a href={item.href} key={item.label} onClick={() => setMenuOpen(false)}>{item.label}<ArrowUpRight size={17} /></a>)}<a href="#admissoes" onClick={() => setMenuOpen(false)}>Faça parte <ArrowUpRight size={17} /></a></nav>}
-      </header>
 
       <section className="hero" aria-label="Bem-vindo à Gustave Eiffel">
         <div className="hero-image" />
@@ -73,9 +38,8 @@ export default function Home() {
 
       <section className="community" id="vida-escolar"><div className="community-image"><div className="image-label"><span>MAIS DO QUE UMA ESCOLA</span><strong>Somos uma<br />comunidade.</strong></div></div><div className="community-copy"><div className="eyebrow light-eyebrow"><span /> A VIDA NA GUSTAVE EIFFEL</div><h2>Aqui, cada<br />história <em>importa.</em></h2><p>É nos encontros, nas descobertas e nas pequenas conquistas de todos os dias que criamos memórias para a vida.</p><p>Juntos, fazemos da escola um lugar de pertença, respeito e inspiração.</p><a className="button button-outline" href="#admissoes">VENHA FAZER PARTE <ArrowUpRight size={17} /></a><div className="community-index">GUSTAVE EIFFEL <span> / </span> UMA COMUNIDADE PARA A VIDA</div></div></section>
 
-      <section className="admissions section-pad" id="admissoes"><div className="wrap admissions-inner"><div><div className="eyebrow blue-eyebrow"><span /> O PRÓXIMO CAPÍTULO COMEÇA AQUI</div><h2>Grandes futuros<br />começam <em>juntos.</em></h2></div><div><p>À procura de uma escola onde o seu educando possa aprender, crescer e pertencer? Estamos prontos para vos receber.</p><a className="button button-blue" href="#contactos">FALE CONNOSCO <ArrowUpRight size={17} /></a></div></div></section>
+      <section className="admissions section-pad" id="admissoes"><div className="wrap admissions-inner"><div><div className="eyebrow blue-eyebrow"><span /> O PRÓXIMO CAPÍTULO COMEÇA AQUI</div><h2>Grandes futuros<br />começam <em>juntos.</em></h2></div><div><p>À procura de uma escola onde o seu educando possa aprender, crescer e pertencer? Estamos prontos para vos receber.</p><a className="button button-blue" href="/admissoes">DESCUBRA AS ADMISSÕES <ArrowUpRight size={17} /></a></div></div></section>
 
-      <footer id="contactos"><div className="wrap footer-top"><div><SchoolLogo light /><p>Educar hoje.<br />Inspirar o amanhã.</p></div><div className="footer-links"><div><span>EXPLORE</span><a href="#a-nossa-escola">A nossa escola</a><a href="#aprendizagem">Aprendizagem</a><a href="#vida-escolar">Vida escolar</a><a href="#admissoes">Admissões</a></div><div><span>CONTACTOS</span><p>Os contactos e a morada serão disponibilizados pela escola.</p><a className="footer-link" href="#admissoes">CONHEÇA A EIFFEL <ArrowUpRight size={16} /></a></div></div></div><div className="wrap footer-bottom"><span>© {new Date().getFullYear()} COMPLEXO ESCOLAR PRIVADO GUSTAVE EIFFEL</span><span>FEITO PARA UM FUTURO MELHOR.</span><a href="#inicio">VOLTAR AO TOPO ↑</a></div></footer>
     </main>
   );
 }
