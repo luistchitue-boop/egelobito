@@ -12,3 +12,5 @@ Instale as dependências com `npm install` e inicie o servidor com `npm run dev`
 - O símbolo gráfico e os textos institucionais são propostas iniciais; substitua-os pela identidade e pelas informações oficiais da escola.
 - Adicione a morada, os contactos e os detalhes reais de admissão antes da publicação.
 - A página de admissões apresenta orientações provisórias: atualize as perguntas frequentes, os prazos, os requisitos e o processo de candidatura com informações oficiais. Não existe ainda um formulário de candidatura ou canal de contacto integrado.
+- Os cartões da página de aprendizagem usam fundos gráficos provisórios; as imagens poderão ser acrescentadas após a seleção pela escola. O texto deve ser confirmado com a proposta pedagógica oficial.
+- Para adicionar fotografias ao carrossel de aprendizagem, coloque-as em `public` e acrescente os respetivos caminhos e descrições à lista `photos` em `app/aprendizagem/galeria.tsx`. As setas ficam ativas quando existir mais de uma fotografia.

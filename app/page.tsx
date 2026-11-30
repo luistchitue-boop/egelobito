@@ -1,4 +1,5 @@
 import { ArrowDown, ArrowRight, ArrowUpRight, BookOpen, GraduationCap, Heart } from "lucide-react";
+import Link from "next/link";
 
 export default function Home() {
   return (
@@ -28,8 +29,8 @@ export default function Home() {
       <section className="learning section-pad" id="aprendizagem">
         <div className="wrap"><div className="section-heading"><div><div className="eyebrow blue-eyebrow"><span /> APRENDER COM PROPÓSITO</div><h2>Uma educação para<br /><em>toda a vida.</em></h2></div><p>Cada etapa é uma nova oportunidade para explorar, criar e desenvolver o potencial de cada aluno.</p></div>
           <div className="learning-grid">
-            <article className="learning-card card-one"><div className="card-overlay" /><div className="card-content"><span>01 / DESCOBRIR</span><BookOpen size={29} strokeWidth={1.4} /><h3>Aprender com<br />curiosidade</h3><p>O primeiro passo para um mundo de descobertas.</p></div><a href="#admissoes" aria-label="Saiba mais sobre a aprendizagem"><ArrowUpRight size={20} /></a></article>
-            <article className="learning-card card-two"><div className="card-overlay" /><div className="card-content"><span>02 / CRESCER</span><GraduationCap size={30} strokeWidth={1.4} /><h3>Crescer com<br />confiança</h3><p>Conhecimento e valores para construir novos caminhos.</p></div><a href="#admissoes" aria-label="Saiba mais sobre o crescimento dos alunos"><ArrowUpRight size={20} /></a></article>
+            <article className="learning-card card-one"><div className="card-overlay" /><div className="card-content"><span>01 / DESCOBRIR</span><BookOpen size={29} strokeWidth={1.4} /><h3>Aprender com<br />curiosidade</h3><p>O primeiro passo para um mundo de descobertas.</p></div><Link href="/aprendizagem#descobrir" aria-label="Saiba mais sobre a aprendizagem"><ArrowUpRight size={20} /></Link></article>
+            <article className="learning-card card-two"><div className="card-overlay" /><div className="card-content"><span>02 / CRESCER</span><GraduationCap size={30} strokeWidth={1.4} /><h3>Crescer com<br />confiança</h3><p>Conhecimento e valores para construir novos caminhos.</p></div><Link href="/aprendizagem#crescer" aria-label="Saiba mais sobre o crescimento dos alunos"><ArrowUpRight size={20} /></Link></article>
             <article className="learning-card card-three"><div className="card-overlay" /><div className="card-content"><span>03 / PERTENCER</span><Heart size={28} strokeWidth={1.4} /><h3>Fazer parte de<br />algo maior</h3><p>Uma comunidade que aprende e evolui em conjunto.</p></div><a href="#vida-escolar" aria-label="Saiba mais sobre a comunidade escolar"><ArrowUpRight size={20} /></a></article>
           </div>
           <div className="learning-note"><span>UMA JORNADA FEITA À MEDIDA DE CADA SONHO.</span><a href="#vida-escolar">CONHEÇA A VIDA NA EIFFEL <ArrowRight size={17} /></a></div>

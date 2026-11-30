@@ -7,7 +7,7 @@ import { SchoolLogo } from "./site-logo";
 
 const navigation = [
   { label: "A nossa escola", href: "/#a-nossa-escola" },
-  { label: "Aprendizagem", href: "/#aprendizagem" },
+  { label: "Aprendizagem", href: "/aprendizagem" },
   { label: "Vida escolar", href: "/#vida-escolar" },
   { label: "Admissões", href: "/admissoes" },
 ];
