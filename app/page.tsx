@@ -1,5 +1,14 @@
+import type { Metadata } from "next";
 import { ArrowDown, ArrowRight, ArrowUpRight, BookOpen, GraduationCap, Heart } from "lucide-react";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Complexo Escolar Privado Gustave Eiffel | Escola no Lobito",
+  description: "Conheça o Complexo Escolar Privado Gustave Eiffel, no Lobito, Angola: uma comunidade para aprender, crescer e construir o futuro.",
+  alternates: {
+    canonical: "/",
+  },
+};
 
 export default function Home() {
   return (

@@ -4,7 +4,10 @@ import { ArrowDown, ArrowRight, ArrowUpRight, MessageCircle, School, UsersRound 
 
 export const metadata: Metadata = {
   title: "Admissões | Complexo Escolar Privado Gustave Eiffel",
-  description: "Conheça a Gustave Eiffel e saiba mais sobre o processo de admissão.",
+  description: "Saiba mais sobre admissões no Complexo Escolar Privado Gustave Eiffel, no Lobito, Angola, e descubra como conhecer a escola.",
+  alternates: {
+    canonical: "/admissoes",
+  },
 };
 
 const questions = [

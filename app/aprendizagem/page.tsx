@@ -6,7 +6,10 @@ import "./aprendizagem.css";
 
 export const metadata: Metadata = {
   title: "Aprendizagem | Complexo Escolar Privado Gustave Eiffel",
-  description: "Conheça a visão de aprendizagem do Complexo Escolar Privado Gustave Eiffel.",
+  description: "Conheça a abordagem de aprendizagem do Complexo Escolar Privado Gustave Eiffel, no Lobito: descobrir, crescer e transformar.",
+  alternates: {
+    canonical: "/aprendizagem",
+  },
 };
 
 const pillars = [
