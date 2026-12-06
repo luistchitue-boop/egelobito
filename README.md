@@ -8,6 +8,7 @@ Instale as dependências com `npm install` e inicie o servidor com `npm run dev`
 
 ## Personalização
 
+- Defina `NEXT_PUBLIC_SITE_URL` com o endereço público canónico do site (por exemplo, `https://www.seudominio.ao`) antes de publicar. Este valor é usado em `sitemap.xml` e `robots.txt`.
 - As fotografias remotas do Unsplash são ilustrativas e devem ser substituídas por imagens autorizadas da escola.
 - O símbolo gráfico e os textos institucionais são propostas iniciais; substitua-os pela identidade e pelas informações oficiais da escola.
 - Adicione a morada, os contactos e os detalhes reais de admissão antes da publicação.
